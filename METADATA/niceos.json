@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:p-h-c:phc-winner-argon2:*:*:*:*:*:*:*:*",
+      "reason": "github P-H-C/phc-winner-argon2"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:argon2:argon2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make"
+    ],
+    "Provides": [
+      "libargon2.so.1()(64bit)"
+    ],
+    "Requires": [
+      "libargon2 = 20190702-1",
+      "libpwquality"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/argon2@20190702-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d20d4381a5625d3822a45e9fc0f3f24db9dde1d889a39d504c925ce39b9f2ed7",
+  "metadata_format": 2,
+  "package_dir": "argon2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/argon2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "20190702.tar.gz",
+        "gost12": "50b1c0809c5cefb9ef2c0962f2059bd339708a7e34d7153e8fc0dc6172160473",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "20190702.tar.gz",
+        "remote_url": "https://github.com/P-H-C/phc-winner-argon2/archive/refs/tags/20190702.tar.gz",
+        "sha256": "daf972a89577f8772602bf2eb38b6a3dd3d922bf5724d45e7f9589b5e830442c",
+        "size": 1505307,
+        "token": "https://github.com/P-H-C/phc-winner-argon2/archive/refs/tags/20190702.tar.gz",
+        "wanted": "20190702.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "20190702-1",
+    "gost12": "bfeeef4b5a62c7181289a56037827441625c2a6f6378061fe44fbbe300633bdd",
+    "license": "Apache-2.0",
+    "name_tag": "argon2",
+    "preprocessed_sha256": "f21b11d09315df8ae660a91ceb958071a6b8c8ea3c90be7ca42280355e8e14dd",
+    "release": "1",
+    "sha256": "fbd70e196f0a298c24f4c80ddce660f0ebf85c6ae85842fa41962ef26502ea2e",
+    "summary": "Library for working with the Argon2 hashing algorithm",
+    "url": "https://github.com/P-H-C/phc-winner-argon2",
+    "version": "20190702"
+  },
+  "upstream_hints": {
+    "github": [
+      "P-H-C/phc-winner-argon2"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

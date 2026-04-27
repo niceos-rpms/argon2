@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "20190702.tar.gz",
+      "gost12": "50b1c0809c5cefb9ef2c0962f2059bd339708a7e34d7153e8fc0dc6172160473",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "20190702.tar.gz",
+      "remote_url": "https://github.com/P-H-C/phc-winner-argon2/archive/refs/tags/20190702.tar.gz",
+      "sha256": "daf972a89577f8772602bf2eb38b6a3dd3d922bf5724d45e7f9589b5e830442c",
+      "size": 1505307,
+      "token": "https://github.com/P-H-C/phc-winner-argon2/archive/refs/tags/20190702.tar.gz",
+      "wanted": "20190702.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "argon2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "20190702-1",
+    "name": "argon2",
+    "release": "1",
+    "version": "20190702"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "argon2.spec",
+    "gost12": "bfeeef4b5a62c7181289a56037827441625c2a6f6378061fe44fbbe300633bdd",
+    "preprocessed_sha256": "f21b11d09315df8ae660a91ceb958071a6b8c8ea3c90be7ca42280355e8e14dd",
+    "sha256": "fbd70e196f0a298c24f4c80ddce660f0ebf85c6ae85842fa41962ef26502ea2e"
+  }
+}

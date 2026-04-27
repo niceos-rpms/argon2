@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/P-H-C/phc-winner-argon2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "argon2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "argon2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20190702-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fbd70e196f0a298c24f4c80ddce660f0ebf85c6ae85842fa41962ef26502ea2e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d20d4381a5625d3822a45e9fc0f3f24db9dde1d889a39d504c925ce39b9f2ed7"
+        }
+      ],
+      "purl": "pkg:rpm/argon2@20190702-1",
+      "type": "library",
+      "version": "20190702-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "daf972a89577f8772602bf2eb38b6a3dd3d922bf5724d45e7f9589b5e830442c"
+        }
+      ],
+      "name": "20190702.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/P-H-C/phc-winner-argon2/archive/refs/tags/20190702.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "20190702.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/P-H-C/phc-winner-argon2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "argon2",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "argon2"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "20190702-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fbd70e196f0a298c24f4c80ddce660f0ebf85c6ae85842fa41962ef26502ea2e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d20d4381a5625d3822a45e9fc0f3f24db9dde1d889a39d504c925ce39b9f2ed7"
+        }
+      ],
+      "purl": "pkg:rpm/argon2@20190702-1",
+      "type": "library",
+      "version": "20190702-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
